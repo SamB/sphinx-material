@@ -23,7 +23,7 @@ FORCE_CLASSIC = FORCE_CLASSIC in ("1", "true")
 
 # -- Project information -----------------------------------------------------
 
-project = "Material for Sphinx"
+project = "Material for Sphinx but the title is longer"
 html_title = "Material for Sphinx"
 
 copyright = "2019, Kevin Sheppard"
